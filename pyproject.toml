@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-qwen3-vl-instruct-abliterated-offline"
+description = "Offline-ready, memory-guarded repackaging of ComfyUI_Qwen3-VL-Instruct-abliterated with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "1.0.1"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfyui-qwen3-vl-instruct-abliterated-offline"
+Upstream = "https://github.com/T8mars/ComfyUI_Qwen3-VL-Instruct-abliterated.git"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "ComfyUI_Qwen3-VL-Instruct-abliterated (Offline)"
+Icon = ""
